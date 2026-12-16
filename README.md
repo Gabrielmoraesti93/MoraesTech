@@ -51,6 +51,7 @@ O GitHub Pages atualiza automaticamente em até 2 minutos após o push.
 📞 Contato
 Gabriel Moraes — Moraes Tech  
 📱 WhatsApp: +55 61 98146-2230  
+📸 Instagram: [@moraestech.bsb](https://www.instagram.com/moraestech.bsb/)  
 🌐 Site: gabrielmoraesti93.github.io/MoraesTech  
 📍 Brasília, DF
 ---
